@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<script type="text/javascript" src="https://cdn-au.onetrust.com/consent/c7f22011-a5da-4a30-8750-4cb18703c00d/OtAutoBlock.js" ></script>
+	<script src="https://cdn-au.onetrust.com/consent/c7f22011-a5da-4a30-8750-4cb18703c00d/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="c7f22011-a5da-4a30-8750-4cb18703c00d" ></script>
+	<script type="text/javascript">
+		// Create a global state object to track OneTrust status
+		window.flourishOneTrust = window.flourishOneTrust || {
+			ready: false
+		};
+
+		function OptanonWrapper() {
+			// Set up consent change listener once
+			OneTrust.OnConsentChanged(() => {
+				document.cookie = `OptanonAlertBoxClosed=${new Date().toISOString()};`
+					+ "SameSite=None;"
+					+ "Secure;"
+					+ `expires=${new Date(Date.now() + 1000 * 60 * 60 * 24 * 365).toUTCString()};`;
+
+				// Set flag and dispatch event for consent change
+				window.flourishOneTrust.ready = true;
+				const oneTrustConsentChangedEvent = new CustomEvent('onetrustconsentchanged');
+				window.dispatchEvent(oneTrustConsentChangedEvent);
+			});
+
+			// Set flag and dispatch event for OneTrust loaded
+			window.flourishOneTrust.ready = true;
+			const oneTrustLoadedEvent = new CustomEvent('onetrustloaded');
+			window.dispatchEvent(oneTrustLoadedEvent);
+		}
+	</script>
+
+	<title>HUMAN COST | Flourish</title>
+
+	<!-- Search engines -->
+	<meta name="description" content="&lt;strong&gt;Simple&lt;/strong&gt;&lt;br&gt;
+Visualize and compare survey results and more through shading, sizing and grouping">
+		<link rel="canonical" href="https://public.flourish.studio/visualisation/28482232/">
+		<link rel="alternate" type="application/json+oembed" href="https://app.flourish.studio/api/v1/oembed?url=https%3A%2F%2Fpublic.flourish.studio%2Fvisualisation%2F28482232%2F&format=json" title="HUMAN COST | Flourish" />
+		<meta name="robots" content="noindex">
+	<!-- Google Plus -->
+	<meta itemprop="name" content="HUMAN COST">
+	<meta itemprop="description" content="A Flourish data visualization by Tarek Hosen">
+	<meta itemprop="image" content="https://public.flourish.studio/published_thumbnails/visualisation/28482232/e0822b9cd589277d.jpg">
+	<!-- Twitter -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="Flourish">
+	<meta name="twitter:title" content="HUMAN COST">
+	<meta name="twitter:description" content="A Flourish data visualization by Tarek Hosen">
+	<meta name="twitter:creator" content="@f_l_o_u_r_i_s_h">
+	<meta name="twitter:image:src" content="https://public.flourish.studio/published_thumbnails/visualisation/28482232/e0822b9cd589277d.jpg">
+	<!-- Open Graph (Facebook & Pinterest) -->
+	<meta property="og:title" content="HUMAN COST">
+	<meta property="og:description" content="A Flourish data visualization by Tarek Hosen">
+	<meta property="og:site_name" content="Flourish">
+	<meta property="og:image" content="https://public.flourish.studio/published_thumbnails/visualisation/28482232/e0822b9cd589277d.jpg">
+	<meta property="fb:app_id" content="102649676918117">
+	<script>if ("ontouchstart" in window) { document.documentElement.classList.add("is-touch"); }</script>
+
+
+	<link rel="stylesheet" type="text/css" href="https://public.flourish.studio/resources/showcase.css">
+	
+	<script data-ot-ignore src="https://public.flourish.studio/resources/showcase.js" charset="utf-8"></script>
+</head>
+<body class="showcase-visualisation">
+	<div class="row header showcase-header has-duplicate-button">
+		<a href="https://app.flourish.studio/" class="logo clickable menu-item">
+			<img class="logo-desktop" data-target="home" src="https://public.flourish.studio/resources/images/logo.svg" alt="Flourish logo">
+			<img class="logo-mobile" data-target="home" src="https://public.flourish.studio/resources/bosh.svg" alt="Flourish logo">
+		</a>
+		<div class="project-title">
+			<h1>HUMAN COST</h1>
+			<h2>By <a href="https://app.flourish.studio/@20212153777tarek">Tarek Hosen</a> on 25 Jul 2026</h2>
+		</div>
+		<div class="action-buttons" onclick=""> <!-- adding onclick for iOS bug https://stackoverflow.com/questions/35187970/css-hover-not-working-on-ios-safari-and-chrome-->
+			<div class="share-group">
+				<div class="social-icons">
+					<span class="circle-icon clickable popup share-facebook" data-popup-head="Share on Facebook"><i class="fa fa-facebook"></i></span>
+					<span class="circle-icon clickable popup share-twitter" data-popup-head="Share on Twitter"><i class="fa fa-twitter"></i></span>
+					<span class="circle-icon clickable popup share-email" data-popup-head="Share by email"><i class="fa fa-envelope-o"></i></span>
+					<span class="circle-icon clickable popup embed" data-popup-head="Embed"><i class="fa fa-code"></i></span>
+					<span class="circle-icon share-mobile" data-popup-head="Share this project"><i class="fa fa-share-square-o"></i></span>
+				</div>
+			</div>
+			<form method="post" action="https://app.flourish.studio/visualisation/28482232/duplicate" class="create-new-container">
+				<button type="submit" class="create-new btn popup" onclick="if (window.sp && window.sp.trackInteraction) { window.sp.trackInteraction({ section: 'showcase', component: 'duplicate', component_id: '28482232', interaction_type: 'clicked' }); }"><i class="fa fa-external-link"></i> Duplicate<span> and edit</span></button>
+			</form>
+		</div>
+	</div>
+	<div class="content">
+		<div class="row showcase">
+			<div class="preview-container">
+				<div class="flourish-embed" data-src="visualisation/28482232"></div>
+			</div>
+			<div id="credits" class="credits-text">
+				<h2>Template credits</h2>
+				<a href="https://app.flourish.studio/†92214">Survey</a> by <strong>Flourish team</strong> <div class="credit-detail"></div>
+			</div>
+		</div>
+	</div>
+	<div class="row footer">
+		<div class="row-contents">
+			<div class="row-inner">
+				<div class="footer-container">
+					<!-- Company section -->
+					<div class="footer-section company">
+						<h4>Company</h4>
+						<ul>
+							<li><a href="https://flourish.studio/company">About us</a></li>
+							<li><a href="https://www.lifeatcanva.com/en/locations/united-kingdom/">Careers</a></li>
+							<li><a href="https://flourish.studio/security">Security</a></li>
+							<li><a href="https://flourish.studio/pricing">Pricing</a></li>
+							<li><a href="https://flourish.studio/terms">Terms</a></li>
+							<li><a href="https://flourish.studio/privacy">Privacy policy</a></li>
+							<li><a href="https://flourish.studio/resources/faq">FAQs</a></li>
+						</ul>
+					</div>
+					<!-- Explore section -->
+					<div class="footer-section explore">
+						<h4>Explore</h4>
+						<ul>
+							<li><a href="https://flourish.studio/examples">Examples</a></li>
+							<li><a href="https://flourish.studio/resources/elections">Elections & polls</a></li>
+							<li><a href="https://flourish.studio/resources/sports">Sports & competitions</a></li>
+							<li><a href="https://flourish.studio/visualisations/maps">Interactive maps</a></li>
+							<li><a href="https://flourish.studio/resources/survey">Survey responses</a></li>
+							<li><a href="https://flourish.studio/visualisations/scrollytelling">Scrollytelling</a></li>
+							<li><a href="https://flourish.studio/visualisations">Chart guides</a></li>
+							<li><a href="https://flourish.studio/blog">Blog</a></li>
+						</ul>
+					</div>
+					<!-- Solutions section -->
+					<div class="footer-section solutions">
+						<h4>Solutions</h4>
+						<ul>
+							<li><a href="https://flourish.studio/solutions/financial-services">Financial services</a></li>
+							<li><a href="https://flourish.studio/solutions/professional-services">Professional services</a></li>
+							<li><a href="https://flourish.studio/solutions/newsrooms">Newsrooms</a></li>
+							<li><a href="https://flourish.studio/solutions/marketing">Marketing</a></li>
+							<li><a href="https://flourish.studio/solutions/not-for-profit">Nonprofits</a></li>
+							<li><a href="https://flourish.studio/solutions/government">Government</a></li>
+						</ul>
+					</div>
+					<!-- Resources section -->
+					<div class="footer-section resources">
+						<h4>Resources</h4>
+						<ul>
+							<li><a href="https://flourish.studio/whats-new">What’s new</a></li>
+							<li><a href="https://help.flourish.studio/">Help docs</a></li>
+							<li><a href="https://flourish.studio/resources/training">Training</a></li>
+							<li><a href="https://flourish.studio/resources/webinar">Webinars</a></li>
+							<li><a href="https://flourish.studio/resources/datasets">Datasets</a></li>
+							<li><a href="https://flourish.studio/accessibility">Accessibility</a></li>
+							<li><a href="https://flourish.studio/experts">Experts network</a></li>
+							<li><a href="https://flourish.studio/developers">For developers</a></li>
+						</ul>
+					</div>
+					<!-- Company address and contact -->
+					<div class="footer-section company-info">
+						<h4>Flourish</h4>
+						<p class="break-text">Flourish is a registered trademark of <span>Canva UK Operations Ltd, UK</span></p>
+						<p>company 08825531</p>
+						<p>33 Hoxton Square</p>
+						<p>London N1 6NN</p>
+					</div>
+				</div>
+			</div>
+			<!-- Stay in touch section with newsletter subscription & social links -->
+			<div class="footer-container-black">
+				<div class="row-inner">
+					<div class="footer-section stay-in-touch">
+						<h4>Stay in touch</h4>
+						<div class="footer-row-items">
+							<div class="btn-social-container">
+								<a href="https://flourish.studio/newsletter"><div class="footer-btn">Subscribe to our newsletter</div></a>
+								<div class="social-links">
+									<a href="https://x.com/f_l_o_u_r_i_s_h" aria-label="X"><img class="icon" src="https://public.flourish.studio/resources/images/x-logo.svg"></a>
+									<a href="https://www.instagram.com/madewithflourish/" aria-label="instagram"><img class="icon" src="https://public.flourish.studio/resources/images/instagram-logo.svg"></a>
+									<a href="https://www.linkedin.com/company/f-l-o-u-r-i-s-h" aria-label="LinkedIn"><img class="icon" src="https://public.flourish.studio/resources/images/linkedin-logo.svg"></a>
+									<a href="https://www.youtube.com/channel/UCWTf4OgEH_MiDvfmjPdkTxg" aria-label="YouTube"><img class="icon" src="https://public.flourish.studio/resources/images/youtube-logo.svg"></a>
+								</div>
+							</div>
+							<div class="footer-credit">
+								<p>©  Flourish, a Canva UK Operations Limited brand. All rights reserved.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script>
+		Flourish.initShowcaseVisualisation("https://public.flourish.studio/", 28482232, ["survey","chart","map","groups","explore","bar","column","small multiples"], 3, "https://flo.uri.sh/visualisation/28482232/embed", );
+	</script>
+	<script data-ot-ignore src="https://public.flourish.studio/resources/embed.js"></script>
+	<script src="https://flourish.studio/js/store-inbound-fields.js" charset="utf-8"></script>
+	<script>
+		window.sp = window.sp || {
+			queue: [],
+			trackInteraction: function(p) { this.queue.push(['trackInteraction', p]); },
+			trackFormInteraction: function(p) { this.queue.push(['trackFormInteraction', p]); },
+			trackGAEvent: function(p) { this.queue.push(['trackGAEvent', p]); }
+		};
+	
+		const q = {
+			trackInteraction: window.sp.trackInteraction,
+			trackFormInteraction: window.sp.trackFormInteraction,
+			trackGAEvent: window.sp.trackGAEvent
+		};
+	
+		// Simple debounce implementation
+		function debounce(fn, wait) {
+			let t;
+			return function() {
+				clearTimeout(t);
+				t = setTimeout(() => fn.apply(this, arguments), wait);
+			};
+		}
+	
+		let is_initialising = false, analytics_has_initialised = false;
+	
+		const initialiseAnalyticsInPartial = debounce(function() {
+			if (is_initialising) return;
+			is_initialising = true;
+	
+			if (typeof window.sp.queue === 'undefined') {
+				window.sp.queue = [];
+				window.sp.trackInteraction = q.trackInteraction;
+				window.sp.trackFormInteraction = q.trackFormInteraction;
+				window.sp.trackGAEvent = q.trackGAEvent;
+			}
+	
+			window.Flourish && window.Flourish.installAnalytics && window.Flourish.installAnalytics({
+				user: undefined,
+				is_dev: false,
+				debug_config: {"SHOW_CONSOLE_LOGS":false},
+				snowplow_collector_url: "https://api.canva.com/_spi/ae/snowplow/5f60f4dc-c844-41b5-9da7-ab8d39e5f475",
+				snowplow_app_id: "flourish",
+				cookie_domain: "flourish.studio",
+				cross_domain_linking: true,
+				cross_domain: ["flourish.studio", "https://flourish-user-preview.com", "https://flourish-user-templates.com"]
+			});
+	
+			analytics_has_initialised = true;
+			is_initialising = false;
+		}, 100);
+	
+		// Set up OneTrust event listeners
+		(function() {
+			window.flourishOneTrust = window.flourishOneTrust || { ready: false };
+			['onetrustloaded', 'onetrustconsentchanged', 'OneTrustGroupsUpdated'].forEach(
+				evt => window.addEventListener(evt, initialiseAnalyticsInPartial)
+			);
+		})();
+	
+		// Initialize analytics in appropriate situations
+		if (false || (window.flourishOneTrust && window.flourishOneTrust.ready)) {
+			initialiseAnalyticsInPartial();
+		} else if (!window.Flourish) {
+			window.addEventListener('DOMContentLoaded', function() {
+				!analytics_has_initialised && window.flourishOneTrust &&
+				window.flourishOneTrust.ready && initialiseAnalyticsInPartial();
+			});
+		}
+	
+		// GA Duplicate Events
+		(function() {
+			// Handle dataLayer.push intercept
+			if (window.dataLayer && Array.isArray(window.dataLayer)) {
+				const origPush = Array.prototype.push;
+				window.dataLayer.push = function() {
+					const args = Array.prototype.slice.call(arguments);
+					args.forEach(function(arg) {
+						const cb = arg && Array.isArray(arg) ? arg[2] && arg[2].event_callback :
+							arg && arg.event_callback;
+	
+						if (Array.isArray(arg) && arg[0] === "event") {
+							window.sp && window.sp.trackGAEvent && window.sp.trackGAEvent(
+								Object.assign({}, arg[2] || {}, {
+									category: "ga4_event",
+									action: arg[1]
+								})
+							);
+						}
+						else if (arg && typeof arg === "object" && arg.event) {
+							const params = {};
+							for (let k in arg) {
+								if (k !== "event" && k !== "event_callback") params[k] = arg[k];
+							}
+							window.sp && window.sp.trackGAEvent && window.sp.trackGAEvent(
+								Object.assign({}, params, {
+									category: "ga4_event",
+									action: arg.event
+								})
+							);
+						}
+						cb && cb();
+					});
+					return origPush.apply(window.dataLayer, args);
+				};
+			}
+	
+			// Handle gtag intercept
+			const orig_gtag = window.gtag;
+			window.gtag = function() {
+				const args = Array.prototype.slice.call(arguments);
+				orig_gtag && orig_gtag.apply(window, args);
+	
+				const cmd = args[0], action = args[1], params = args[2] || {};
+				if (cmd === "event") {
+					const cb = params.event_callback;
+					const other = {};
+					for (let k in params) {
+						if (k !== "event_callback") other[k] = params[k];
+					}
+					window.sp.trackGAEvent(Object.assign({}, other, {
+						category: "ga4_event",
+						action: action
+					}));
+					cb && cb();
+				}
+			};
+		})();
+	</script>
+</body>
+</html>
